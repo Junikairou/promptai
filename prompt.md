@@ -1,4 +1,4 @@
-# PROMPT — Promptory
+# PROMPT — Ai need prompts
 
 Ce fichier centralise les modalités, règles, informations et l'historique du projet.
 À copier-coller en début de conversation avec n'importe quelle IA pour reprendre le travail.
@@ -19,7 +19,7 @@ Ce fichier centralise les modalités, règles, informations et l'historique du p
 
 ## Projet
 
-Site statique de navigation de prompts IA, prêt à déployer sur Netlify.
+Site statique de navigation de prompts IA ("Ai need prompts", domaine aineedprompts.com), prêt à déployer sur Netlify.
 
 ## Emplacement de travail
 
@@ -60,6 +60,9 @@ Site statique de navigation de prompts IA, prêt à déployer sur Netlify.
 - 2026-07-30 : Renommage de `HANDOFF.md` en `prompt.md`, ajout des règles impératives de collaboration.
 - 2026-07-30 : Intégration Google AdSense (`ca-pub-1795413868017320`) : script dans `index.html` et `prompt.html`, `ads.txt` créé, guide `ADSENSE.md` ajouté.
 - 2026-07-30 : Site en attente de validation AdSense → passage en annonces automatiques (script seul, sans unités manuelles) ; les 4 bandeaux visuels d'origine restaurés.
+- 2026-07-30 : Renommage du site en "Ai need prompts" (logo, titres, meta, footer).
+- 2026-07-30 : Passage de 7 à 50 prompts (10 catégories x 5 : Rédaction, Business, Design, Développement, Marketing, Productivité, Éducation, Santé & bien-être, RH & recrutement, Finance ; 9 IA : ChatGPT, Claude, Midjourney, Cursor, Notion AI, Gemini, Perplexity, DeepSeek, Grok).
+- 2026-07-30 : Ajout d'un exemple de résultat sur chaque fiche `prompt.html`, adapté au type de contenu (calendrier, code, liste, etc.).
 
 ## Prochaines actions
 
