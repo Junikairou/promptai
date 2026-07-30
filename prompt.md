@@ -23,7 +23,7 @@ Site statique de navigation de prompts IA ("Ai need prompts", domaine aineedprom
 
 ## Emplacement de travail
 
-`C:\Users\daich\Downloads\promptai`
+`C:\Users\daich\Downloads\AI Need Prompts`
 
 ## Fichiers importants
 
@@ -35,7 +35,7 @@ Site statique de navigation de prompts IA ("Ai need prompts", domaine aineedprom
 - Les filtres Catégorie + IA sont fonctionnels sur `index.html`.
 - Les cartes ouvrent les fiches sur `prompt.html`.
 - Les fiches comprennent deux emplacements publicitaires et un bouton de copie.
-- Le dépôt Git local est initialisé, avec le distant `https://github.com/Junikairou/promptai.git`.
+- Le dépôt Git local est initialisé, avec le distant `https://github.com/Junikairou/aineedprompts.git`.
 - `prompt.md` remplace l'ancien `HANDOFF.md` (renommé le 2026-07-30).
 
 ## Procédure de travail
@@ -63,9 +63,21 @@ Site statique de navigation de prompts IA ("Ai need prompts", domaine aineedprom
 - 2026-07-30 : Renommage du site en "Ai need prompts" (logo, titres, meta, footer).
 - 2026-07-30 : Passage de 7 à 50 prompts (10 catégories x 5 : Rédaction, Business, Design, Développement, Marketing, Productivité, Éducation, Santé & bien-être, RH & recrutement, Finance ; 9 IA : ChatGPT, Claude, Midjourney, Cursor, Notion AI, Gemini, Perplexity, DeepSeek, Grok).
 - 2026-07-30 : Ajout d'un exemple de résultat sur chaque fiche `prompt.html`, adapté au type de contenu (calendrier, code, liste, etc.).
+- 2026-07-30 : Nettoyage complet — dossier de travail renommé `promptai` → `AI Need Prompts`, dernières mentions de l'ancien nom (« Promptory ») remplacées dans `ADSENSE.md` et les clés `localStorage` de `index.html`/`prompt.html` (`promptory-theme` → `ainp-theme`).
+- 2026-07-30 : Dépôt GitHub distant renommé `Junikairou/promptai` → `Junikairou/aineedprompts` ; remote local mis à jour en conséquence.
+- 2026-07-30 : `ADSENSE.md` fusionné dans `prompt.md` (section « AdSense ») puis supprimé, pour réduire le nombre de fichiers du dossier.
+
+## AdSense
+
+- État actuel : en attente de validation du site.
+- `ads.txt` créé à la racine avec l'extrait AdSense (nécessaire pour la validation).
+- Script AdSense (`ca-pub-1795413868017320`) présent dans le `<head>` de `index.html` et `prompt.html`.
+- Mode choisi : **annonces automatiques** — Google décide seul où placer les pubs, aucune unité manuelle pour l'instant.
+- Les 4 bandeaux "Publicité" pointillés d'origine sont restaurés tels quels (visuels uniquement, pas de vraie pub dedans) en attendant la validation.
+- Une fois le site validé par Google : soit garder les annonces automatiques, soit revenir intégrer les 4 unités manuelles dans les emplacements existants.
 
 ## Prochaines actions
 
 - Attendre la validation du site par Google AdSense.
-- Une fois validé, décider entre garder les annonces automatiques ou créer les 4 unités manuelles (voir `ADSENSE.md`).
+- Une fois validé, décider entre garder les annonces automatiques ou créer les 4 unités manuelles (voir section AdSense ci-dessus).
 - Vérifier que `git push` fonctionne (authentification GitHub côté PC à confirmer).

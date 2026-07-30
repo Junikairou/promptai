@@ -85,8 +85,8 @@
   </main><footer class="wrap"><span>© 2026 Ai need prompts</span><span>Créé pour mieux dialoguer avec l'IA.</span></footer>
   <script>
     const root=document.documentElement,theme=document.querySelector('#theme');
-    const saved=localStorage.getItem('promptory-theme'); if(saved){root.dataset.theme=saved;theme.textContent=saved==='dark'?'☀':'☾'}
-    theme.onclick=()=>{const dark=root.dataset.theme!=='dark';root.dataset.theme=dark?'dark':'light';localStorage.setItem('promptory-theme',dark?'dark':'light');theme.textContent=dark?'☀':'☾'};
+    const saved=localStorage.getItem('ainp-theme'); if(saved){root.dataset.theme=saved;theme.textContent=saved==='dark'?'☀':'☾'}
+    theme.onclick=()=>{const dark=root.dataset.theme!=='dark';root.dataset.theme=dark?'dark':'light';localStorage.setItem('ainp-theme',dark?'dark':'light');theme.textContent=dark?'☀':'☾'};
     const cards=[...document.querySelectorAll('.card')],categoryChips=[...document.querySelectorAll('#categoryList .chip')],aiChips=[...document.querySelectorAll('#aiList .chip')],query=document.querySelector('#query'),count=document.querySelector('#resultCount');let category='Tous',ai='Toutes';
     function filter(){const term=query.value.toLowerCase();let n=0;cards.forEach(card=>{const show=(category==='Tous'||card.dataset.category===category)&&(ai==='Toutes'||card.dataset.ai===ai)&&card.textContent.toLowerCase().includes(term);card.hidden=!show;if(show)n++});count.textContent=`${n} fiche${n!==1?'s':''} à découvrir`}
     categoryChips.forEach(chip=>chip.onclick=()=>{category=chip.dataset.category;categoryChips.forEach(x=>x.classList.toggle('active',x===chip));filter()});aiChips.forEach(chip=>chip.onclick=()=>{ai=chip.dataset.ai;aiChips.forEach(x=>x.classList.toggle('active',x===chip));filter()});query.oninput=filter;document.querySelector('#search').onsubmit=e=>{e.preventDefault();filter();document.querySelector('#explorer').scrollIntoView({behavior:'smooth'})};
