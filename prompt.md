@@ -58,9 +58,11 @@ Site statique de navigation de prompts IA, prêt à déployer sur Netlify.
 ## Journal des modifications
 
 - 2026-07-30 : Renommage de `HANDOFF.md` en `prompt.md`, ajout des règles impératives de collaboration.
-- 2026-07-30 : Intégration Google AdSense (`ca-pub-1795413868017320`) : script dans `index.html` et `prompt.html`, 4 unités de pub (2 par page), `ads.txt` créé, guide `ADSENSE.md` ajouté.
+- 2026-07-30 : Intégration Google AdSense (`ca-pub-1795413868017320`) : script dans `index.html` et `prompt.html`, `ads.txt` créé, guide `ADSENSE.md` ajouté.
+- 2026-07-30 : Site en attente de validation AdSense → passage en annonces automatiques (script seul, sans unités manuelles) ; les 4 bandeaux visuels d'origine restaurés.
 
 ## Prochaines actions
 
-- Créer les 4 unités de pub dans le tableau de bord AdSense et remplacer les `SLOT_*` (voir `ADSENSE.md`).
+- Attendre la validation du site par Google AdSense.
+- Une fois validé, décider entre garder les annonces automatiques ou créer les 4 unités manuelles (voir `ADSENSE.md`).
 - Vérifier que `git push` fonctionne (authentification GitHub côté PC à confirmer).
