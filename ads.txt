@@ -6,3 +6,4 @@
 # (le même que celui utilisé dans index.html, avec le préfixe "pub-" au lieu de "ca-pub-")
 
 google.com, pub-1795413868017320, DIRECT, f08c47fec0942fa0
+
